@@ -1,0 +1,10 @@
+# Main Navigation Sidebar
+main:
+  - title: "Professional Pillars"
+    children:
+      - title: "Retail Operations"
+        url: /
+      - title: "Bicycle Training"
+        url: /bicycle/
+      - title: "Data & Analytics"
+        url: /data-visuals/
